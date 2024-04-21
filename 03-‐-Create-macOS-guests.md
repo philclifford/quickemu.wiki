@@ -1,3 +1,5 @@
+# Automatically create macOS guests
+
 `quickget` automatically downloads a macOS recovery image and creates a virtual machine configuration. **Installing macOS in a VM can be a bit finicky, if you encounter problems, [check the Discussions](https://github.com/quickemu-project/quickemu/discussions) for solutions or ask for help there** 🛟
 
 ``` shell
