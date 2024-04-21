@@ -34,7 +34,7 @@ switch to a new series.
 
 **Ubuntu flavours**
 
-All the official Ubuntu flavours are supported, just replace `ubuntu` with your preferred flavour: edubuntu` (*Edubuntu*), `kubuntu` (*Kubuntu*), `lubuntu` (*Lubuntu*), `ubuntu-budgie` (*Ubuntu Budgie*), `ubuntucinnamon` (*Ubuntu Cinnamon*), `ubuntukylin` (*Ubuntu Kylin*), `ubuntu-mate` (*Ubuntu MATE*), `ubuntustudio` (*Ubuntu Studio*), `ubuntu-unity` (*Ubuntu Unity*), `xubuntu` (*Xubuntu*).
+All the official Ubuntu flavours are supported, just replace `ubuntu` with your preferred flavour: `edubuntu` (*Edubuntu*), `kubuntu` (*Kubuntu*), `lubuntu` (*Lubuntu*), `ubuntu-budgie` (*Ubuntu Budgie*), `ubuntucinnamon` (*Ubuntu Cinnamon*), `ubuntukylin` (*Ubuntu Kylin*), `ubuntu-mate` (*Ubuntu MATE*), `ubuntustudio` (*Ubuntu Studio*), `ubuntu-unity` (*Ubuntu Unity*), `xubuntu` (*Xubuntu*).
 
 # Manually create Linux guests
 
