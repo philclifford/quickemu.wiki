@@ -1,3 +1,27 @@
+Quickemu is available in the repositories of the following distros
+(packaging status by [Repology.org](https://repology.org/)):
+
+<div align="center">
+<table>
+<tbody>
+<tr valign="top">
+<td>
+
+[![Packaging
+status of quickemu](https://repology.org/badge/vertical-allrepos/quickemu.svg?header=quickemu)](https://repology.org/project/quickemu/versions)
+
+</td>
+<td>
+
+[![Packaging
+status](https://repology.org/badge/vertical-allrepos/quickgui.svg?header=quickgui)](https://repology.org/project/quickgui/versions)
+
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+
 ## Arch Linux
 
 Quickemu is available from the AUR (Arch user repository), and can be installed via any AUR helper. Assuming your AUR helper is yay, Run the
