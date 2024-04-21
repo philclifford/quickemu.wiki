@@ -59,7 +59,7 @@ To install via Flakes:
 # TODO (flake users, please add an example!)
 ```
 
-### Any Linux (installing from source)
+## Any Linux (installing from source)
 
 ``` shell
 git clone --filter=blob:none https://github.com/quickemu-project/quickemu
@@ -109,7 +109,7 @@ sudo apt install qemu bash coreutils ovmf grep jq lsb-base procps python3 geniso
 sudo dnf install qemu bash coreutils edk2-tools grep jq lsb procps python3 genisoimage usbutils util-linux sed socat spice-gtk-tools swtpm wget xdg-user-dirs xrandr unzip
 ```
 
-### Install requirements on macOS hosts
+## Install on macOS
 
 macOS support is a **work in progress**. See [issue 248](https://github.com/quickemu-project/quickemu/issues/248) for more information.
 
