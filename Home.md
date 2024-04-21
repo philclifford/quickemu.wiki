@@ -7,4 +7,5 @@ The wiki describes how to quickly get up and running with `quickemu` and then co
 - [**Create-Windows-virtual-machines**](https://github.com/quickemu-project/quickemu/wiki/04-Create-Windows-virtual-machines) 🪟
 - [**Advanced-quickemu-configuration**](https://github.com/quickemu-project/quickemu/wiki/05-Advanced-quickemu-configuration) 🔧
 - [**Advanced-quickget-features**](https://github.com/quickemu-project/quickemu/wiki/06-Advanced-quickget-features) 🤓
+- [**Alternative-frontends**](https://github.com/quickemu-project/quickemu/wiki/07-Alternative-frontends) 🧑‍💻
 
