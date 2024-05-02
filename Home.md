@@ -1,7 +1,7 @@
 **Quickemu can quickly create and run optimised Windows, macOS and Linux virtual machines.**
 
 
-This wiki describes how to quickly get up and running with `quickemu` and also covers more advanced configuration and usage.
+This wiki describes how to quickly get up and running with `quickemu` and more advanced configuration and usage.
 
 - [**Installation**](https://github.com/quickemu-project/quickemu/wiki/01-Installation) 💾
 - [**Create Linux virtual machines**](https://github.com/quickemu-project/quickemu/wiki/02-Create-Linux-virtual-machines) 🐧
@@ -10,5 +10,5 @@ This wiki describes how to quickly get up and running with `quickemu` and also c
 - [**Advanced quickemu configuration**](https://github.com/quickemu-project/quickemu/wiki/05-Advanced-quickemu-configuration) 🔧
 - [**Advanced quickget features**](https://github.com/quickemu-project/quickemu/wiki/06-Advanced-quickget-features) 🤓
 - [**Alternative frontends**](https://github.com/quickemu-project/quickemu/wiki/07-Alternative-frontends) 🧑‍💻
-- [**References**]()
+- [**References**](https://github.com/quickemu-project/quickemu/wiki/08-References) 📚️
 
