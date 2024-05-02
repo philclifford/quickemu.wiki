@@ -1,6 +1,6 @@
 # Connecting to your VM
 
-## SPICE
+**SPICE**
 
 The following features are available while using the SPICE protocol:
 
@@ -16,7 +16,7 @@ quickemu --vm ubuntu-22.04.conf --display spice
 
 To enable copy/paste with a Windows guest, install [SPICE Windows guest tools](https://www.spice-space.org/download.html) in the guest VM.
 
-## Headless
+**Headless**
 
 To start a VM with SPICE enabled, but no display attached use `--display none`.
 This requires that the `spicy` client is installed, available from the `spice-client-gtk` package in Debian/Ubuntu to connect to the running VM
@@ -65,7 +65,7 @@ Add additional lines to your virtual machine configuration:
 - `ram="4G"` - Specify the amount of RAM to allocate to the VM
 - `disk_size="16G"` - Specify the size of the virtual disk allocated to the VM
 
-## Disk preallocation
+**Disk preallocation**
 
 Preallocation mode (allowed values: `off` (default), `metadata`, `falloc`, `full`). An image with preallocated metadata is initially larger but can improve performance when the image needs to grow.
 
@@ -76,7 +76,7 @@ configuration.
 preallocation="metadata"
 ```
 
-## CD-ROM disks
+**CD-ROM disks**
 
 If you want to expose an ISO image from the host to guest add the following line to the VM configuration:
 
@@ -84,7 +84,7 @@ If you want to expose an ISO image from the host to guest add the following line
 fixed_iso="/path/to/image.iso"
 ```
 
-## Floppy disks
+**Floppy disks**
 
 If you're like [Alan Pope](https://popey.com) you'll probably want to
 mount a floppy disk image in the guest. To do so add the following line
@@ -117,17 +117,21 @@ If everything is set up correctly, the `smbd` address will be printed when the v
 
 If using a Windows guest, right-click on "This PC", click "Add a network location", and paste this address, removing `smb:` and replacing forward slashes with backslashes (in this example `\\10.0.2.4\qemu`).
 
-## SPICE WebDAV 🐧 🪟
+**SPICE WebDAV**
+
+Supported on Linux and Windows guests.
 
 -   TBD
 
-## VirtIO-9P 🐧 🍏
+**VirtIO-9P**
+
+Supported on Linux and macOS guests
 
 -   TBD
 
 # Networking
 
-## Port forwarding
+**Port forwarding**
 
 Add an additional line to the virtual machine configuration. For example:
 
@@ -140,7 +144,7 @@ In the example above:
 - Port 8123 on the host is forwarded to port 8123 on the guest.
 - Port 8888 on the host is forwarded to port 80 on the guest.
 
-## Disable networking
+**Disable networking**
 
 To completely disable all network interfaces in a guest VM add this additional line to your virtual machine configuration:
 
@@ -148,7 +152,7 @@ To completely disable all network interfaces in a guest VM add this additional l
 network="none"
 ```
 
-## Restricted networking
+**Restricted networking**
 
 You can isolate the guest from the host (and broader network) using the restrict option, which will restrict networking to just the guest and any virtual devices.
 
@@ -158,7 +162,7 @@ This can be used to prevent software running inside the guest from phoning home 
 network="restrict"
 ```
 
-## Bridged networking
+**Bridged networking**
 
 To connect your virtual machine to a preconfigured network bridge, add an additional line to your virtual machine configuration:
 
@@ -179,14 +183,14 @@ macaddr="52:54:00:AB:51:AE"
 
 Quickemu supports USB redirection via SPICE pass-through and host pass-through.
 
-## SPICE redirection (recommended)
+**SPICE redirection (recommended)**
 
 Using SPICE for USB pass-through is easiest as it doesn't require any elevated permission:
 
 - Start Quickemu with `--display spice` and then
 - Select `Input` -\> `Select USB Device for redirection` from the menu to choose which device(s) you want to attach to the guest.
 
-### Enabling SPICE redirection on NixOS
+**Enabling SPICE redirection on NixOS**
 
 If you encounter this error when using NixOS as the host:
 
@@ -200,7 +204,7 @@ Try setting [the following option](https://search.nixos.org/options?channel=23.1
 virtualisation.spiceUSBRedirection.enable = true;
 ```
 
-## Host redirection (**NOT Recommended**)
+**Host redirection (*NOT recommended*)**
 
 **USB host redirection is not recommended**, it is provided purely for backwards compatibility for older versions of Quickemu. Using SPICE is preferred, see above.
 
@@ -225,7 +229,8 @@ like this:
                     ERROR! USB permission changes are required 👆
 ```
 
-## TPM
+# TPM
 
-Since Quickemu 2.2.0 a software emulated TPM device can be added to guest virtual machines. Just add `tpm="on"` to your VM configuration.
-`quickget` will automatically add this line to Windows 11 virtual machines.
+Since Quickemu 2.2.0 a software emulated TPM device can be added to guest virtual machines.
+Just add `tpm="on"` to your VM configuration.
+- **NOTE!** `quickget` will automatically add this line to Windows 11 virtual machines.
