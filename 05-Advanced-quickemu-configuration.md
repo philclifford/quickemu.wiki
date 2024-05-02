@@ -54,7 +54,7 @@ configuration to enable legacy BIOS.
 boot="legacy"
 ```
 
-# Tuning CPU, RAM & Disks
+# CPU, RAM & Disks
 
 By default, Quickemu will calculate the number of CPUs cores and RAM to allocate to a VM based on the specifications of your host computer. 
 You can override this default behaviour and tune the VM configuration to your liking.
