@@ -98,9 +98,9 @@ floppy="/path/to/floppy.img"
 
 All File Sharing options will only expose `~/Public` (or localised variations) for the current user to the guest VMs.
 
-## Samba 🐧 🍏 🪟
+**Samba**
 
-If `smbd` is available on the host, Quickemu will automatically enable the built-in QEMU support for exposing a Samba share from the host to
+Supported on Linux, macOS and Windows guests. If `smbd` is available on the host, Quickemu will automatically enable the built-in QEMU support for exposing a Samba share from the host to
 the guest.
 
 You can install the minimal Samba components on Ubuntu using:
