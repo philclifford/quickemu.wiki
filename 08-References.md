@@ -1,6 +1,3 @@
-
-## References
-
 Here's a collection of useful references that assisted the development of Quickemu.
 
 - **General**
