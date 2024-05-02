@@ -244,7 +244,7 @@ shortcut.
 quickemu --vm ubuntu-22.04-desktop.conf --shortcut
 ```
 
-**Screen and window size (Linux guests only)**
+# Screen and window size (Linux guests only)
 
 `qemu` will always default to the primary monitor to display the VM's window.
 
