@@ -129,7 +129,7 @@ sudo dnf install qemu bash coreutils edk2-tools grep jq lsb procps python3 genis
 
 ## Install on macOS
 
-macOS support is a **work in progress**. See [issue 248](https://github.com/quickemu-project/quickemu/issues/248) for more information.
+macOS support is a **work in progress**. See [issue 447](https://github.com/quickemu-project/quickemu/issues/447) for more information.
 
 ``` shell
 brew install qemu bash coreutils grep jq python@3.10 cdrtools gnu-sed spice-gtk wget zsync
