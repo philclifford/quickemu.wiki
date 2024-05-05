@@ -4,9 +4,9 @@ Here are the command line arguments for `quickemu`.
 
 ```text
 Usage
-  quickemu --vm ubuntu.conf [optional params]
+  quickemu --vm ubuntu.conf <arguments>
 
-List of optional parameters:
+Arguments
   --access                          : Enable remote spice access support. 'local' (default), 'remote', 'clientipaddress'
   --braille                         : Enable braille support. Requires SDL.
   --delete-disk                     : Delete the disk image and EFI variables
