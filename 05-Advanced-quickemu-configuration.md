@@ -150,7 +150,7 @@ quickemu --vm ubuntu-22.04-desktop.conf --width 1920 --height 1080
 
 ## macOS display resolutions
 
-In order to set the display resolution on macOS you will also need to install [SwitchResX](https://www.madrau.com/) in the macOS to get the best results.
+In order to set the display resolution on macOS you will also need to install [SwitchResX](https://www.madrau.com/) in the macOS VM to get the best results.
 
 # File Sharing
 
