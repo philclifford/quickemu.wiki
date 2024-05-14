@@ -161,7 +161,7 @@ sudo emerge --ask --noreplace app-emulation/qemu \
 Install the Quickemu requirements using brew:
 
 ``` shell
-brew install bash cdrtools coreutils jq ncurses pciutils procps python3 qemu unzip usbutils samba socat spice-gtk swtpm zsync
+brew install bash cdrtools coreutils jq ncurses pciutils procps python3 qemu usbutils samba socat spice-gtk swtpm zsync
 ```
 
 Now clone the project:
