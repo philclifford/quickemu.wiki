@@ -12,10 +12,10 @@ Advanced usage:
   quickget --download ubuntu 22.04
 
 Arguments:
-  -[12345]        <os>                     : Show info* about OS
   --download      <os> <release> [edition] : Download image; no VM configuration
   --create-config <os> [path/url]          : Create VM config for a OS image
   --open-homepage <os>                     : Open homepage for the OS
+  --show          [os]                     : Show OS information
   --version                                : Show version
   --help                                   : Show this help message
 -------------------------- For testing & development ---------------------------
@@ -25,8 +25,6 @@ Arguments:
   --list-csv                               : List everything in csv format
   --list-json                              : List everything in json format
 --------------------------------------------------------------------------------
- *info: 1=Logo 2=Based of 3=Credentials 4=Homepage 5=Short info
-        Can be used in any combination like -13254 or -52
 ```
 
 # Adding a new OS to quickget
