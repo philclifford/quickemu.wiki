@@ -3,12 +3,11 @@
 `quickget` can download [**Windows 10**](https://www.microsoft.com/software-download/windows10) and [**Windows 11**](https://www.microsoft.com/software-download/windows11) automatically and create an optimised virtual machine configuration.
 This configuration also includes the [VirtIO drivers for Windows](https://fedorapeople.org/groups/virt/virtio-win/direct-downloads/).
 
-**Windows 8.1** is also supported but lacks automated installation or driver optimisation.
-
 `quickget` can also download [Windows 10 LTSC](https://www.microsoft.com/en-us/evalcenter/download-windows-10-enterprise)
 and Windows Server [2012-r2](https://www.microsoft.com/en-us/evalcenter/download-windows-server-2012-r2),
 [2016](https://www.microsoft.com/en-us/evalcenter/download-windows-server-2016), [2019](https://www.microsoft.com/en-us/evalcenter/download-windows-server-2019), and [2022](https://www.microsoft.com/en-us/evalcenter/download-windows-server-2022).
-No automated installation is supported for these releases.
+
+**NOTE!** No automated installation is supported for Windows 10 LTSC or Windows Server. Windows Server installation does not automatically configure VirtIO as it uses emulated IDE disks and Intel E1000 network devices instead.
 
 ``` shell
 quickget windows 11
