@@ -22,7 +22,7 @@ status](https://repology.org/badge/vertical-allrepos/quickgui.svg?header=quickgu
 To install Quickgui on Ubuntu:
 
 ``` shell
-sudo add-apt-repository ppa:yannick-mauray/quickgui
+sudo add-apt-repository ppa:flexiondotorg/quickemu
 sudo apt update
 sudo apt install quickgui
 ```
